@@ -147,3 +147,8 @@ The script reads the log file incrementally (only new lines since the last posit
 **Multi-OS log support** — The log path is hardcoded to /var/log/auth.log, which only works on Ubuntu/WSL. CentOS/RHEL use /var/log/secure, and some newer systems don't write a log file at all. The idea is to auto-detect the right source at startup rather than making the user pass it manually.
 
 **Remote alerting** — An email notification on brute-force alerts would make this actually useful in a real environment.
+
+---
+
+## Demo Video:
+[SSH Logging System Demo Video](https://drive.google.com/file/d/1lb96NmS3ZzIlwMlUHBXMDxHXrnZhhkYY/view?usp=drive_link)
